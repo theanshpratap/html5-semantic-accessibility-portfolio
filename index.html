@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Accessible personal portfolio of Ansh Pratap, showcasing projects, skills, and contact information." />
+  <meta name="keywords" content="portfolio, web developer, HTML5, accessibility, projects, Ansh Pratap" />
+  <meta name="author" content="Ansh Pratap" />
+  <meta property="og:title" content="Ansh Pratap | Accessible Portfolio" />
+  <meta property="og:description"
+    content="A semantic HTML5 portfolio built with accessibility and SEO best practices." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://example.com/" />
+  <title>Accessible Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="logo" href="index.html" aria-label="Ansh Pratap homepage">Ansh</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="sr-only">Open navigation menu</span>
+        ☰
+      </button>
+      <ul id="primary-menu" class="nav-menu">
+        <li><a aria-current="page" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Semantic HTML5 • WCAG Friendly • SEO Ready</p>
+        <h1 id="hero-title">Hi, I am Ansh</h1>
+        <p>I build clean, accessible, and responsive web experiences using modern HTML5 standards.</p>
+        <a class="btn" href="projects.html">View my projects</a>
+
+        <a class="btn btn-outline" href="contact.html">Contact Me</a>
+
+      </div>
+    </section>
+
+    <section class="container" aria-labelledby="features-title">
+      <h2 id="features-title">Portfolio Highlights</h2>
+      <div class="cards" role="list">
+        <article class="card" role="listitem">
+          <h3>Semantic Structure</h3>
+          <p>Uses meaningful tags such as header, nav, main, section, article, aside, and footer.</p>
+        </article>
+        <article class="card" role="listitem">
+          <h3>Accessible Design</h3>
+          <p>Includes skip links, visible focus states, ARIA labels, keyboard navigation, and proper form labels.</p>
+        </article>
+        <article class="card" role="listitem">
+          <h3>SEO Friendly</h3>
+          <p>Optimized title, meta description, headings, Open Graph tags, and clean page structure.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside class="container note" aria-labelledby="quick-note-title">
+      <h2 id="quick-note-title">Quick Note</h2>
+      <p>This website skeleton is designed to score high in Lighthouse Accessibility and SEO audits.</p>
+    </aside>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <p>&copy; 2026 Ansh. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
